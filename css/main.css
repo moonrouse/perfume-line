@@ -1,0 +1,318 @@
+@font-face {
+  font-family: "Quicksand";
+  src: url("../fonds/Quicksand-VariableFont_wght.svg") format("svg");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  background: #f9f9f9;
+  color: #303030;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.5s ease;
+}
+
+.burger {
+  display: none;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  color: #fff;
+
+}
+
+.burger:hover {
+  opacity: 0.7;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1170px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 234%;
+}
+
+.menu {
+  display: flex;
+  gap: 120px;
+}
+
+.menu a {
+  opacity: 0.5;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.menu a:hover {
+  opacity: 1;
+}
+
+.icons {
+  display: flex;
+  gap: 40px;
+  list-style-type: none;
+}
+
+.icons img {
+  width: 20px;
+  height: 20px;
+}
+
+.icons a:hover {
+  opacity: 0.7;
+}
+
+.nav {
+  background: #2d2d2d;
+  color: #ffff;
+  padding: 10px 0;
+}
+
+.nav>.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.content {
+  margin-top: 100px;
+  text-align: center;
+}
+
+.header>.content {
+  height: 731px;
+  background-image: url(../img/header.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.content h1 {
+  font-weight: 500;
+  font-size: 96px;
+  line-height: 78%;
+  color: #fff;
+
+}
+
+.header .more {
+  margin-top: 100px;
+  border-radius: 12px;
+  width: 199px;
+  height: 75px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.About>h2 {
+  margin-top: 100px;
+  margin-bottom: 40px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 187%;
+
+
+}
+
+.About p {
+  max-width: 923px;
+  margin: 0 auto;
+  text-indent: 20px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 200%;
+  text-align: center;
+}
+
+.COLLECTION {
+  display: flex;
+
+  gap: 30px;
+  margin-top: 80px;
+  margin-bottom: 100px;
+}
+
+.COLLECTION .we {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 94%;
+  margin-bottom: 37px;
+}
+
+.COLLECTION p {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 150%;
+}
+
+.discover {
+  margin-top: auto;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  width: 160px;
+  height: 75px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 375%;
+  color: #fff;
+  background: #000;
+}
+
+.img-box {
+  max-width: 555px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.img-box img {
+  object-fit: cover;
+  width: 100%;
+}
+
+.COLLECTION2 {
+  display: flex;
+  margin-top: 100px;
+  margin-bottom: 129px;
+  gap: 40px;
+}
+
+.title2 {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 94%;
+  margin-bottom: 40px;
+}
+
+.title2 h3 {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 94%;
+}
+
+.COLLECTION2 p {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 150%;
+  margin-bottom: 80px;
+}
+
+.discover2 {
+  margin-top: auto;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  width: 160px;
+  height: 75px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 375%;
+  color: #fff;
+  background: #000;
+}
+
+.COLLECTION2 img {
+  object-fit: cover;
+  width: 100%;
+  max-width: 555px;
+}
+
+footer {
+  background: #2d2d2d;
+  color: #fff;
+}
+
+.nav2 .container {
+  height: 215px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo2 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 234%;
+}
+
+.nav2 ul {
+  display: flex;
+  gap: 120px;
+  list-style-type: none;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 375%;
+}
+
+.menu2 a {
+  opacity: 0.5;
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.5s ease;
+
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.menu2 a:hover {
+  opacity: 1;
+}
+
+.icons2 {
+  display: flex;
+  gap: 40px;
+  list-style-type: none;
+}
+
+.icons2 a:hover {
+  opacity: 0.7;
+}
+
+.nav .icons2 img {
+  width: 20px;
+  height: 20px;
+}
