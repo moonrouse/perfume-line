@@ -20,6 +20,9 @@ a {
   color: inherit;
   transition: opacity 0.5s ease;
 }
+.window{
+  position: fixed;
+}
 
 .burger {
   display: none;
