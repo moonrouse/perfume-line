@@ -20,8 +20,33 @@ a {
   color: inherit;
   transition: opacity 0.5s ease;
 }
-.window{
+.window {
   position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7);
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  display: none;
+}
+.window:target {
+  display: flex;
+}
+.window svg {
+  position: relative;
+  margin: 10px;
+  left: 0;
+  top: 0;
+}
+.window form {
+  background: #b3b7ba;
+  color: #000;
+  height: 400px;
+  width: 400px;
+  border-radius: 10px;
 }
 
 .burger {
@@ -33,7 +58,6 @@ a {
   appearance: none;
   -webkit-appearance: none;
   color: #fff;
-
 }
 
 .burger:hover {
@@ -93,11 +117,10 @@ ul {
   padding: 10px 0;
 }
 
-.nav>.container {
+.nav > .container {
   display: flex;
   align-items: center;
   justify-content: space-between;
-
 }
 
 .content {
@@ -105,7 +128,7 @@ ul {
   text-align: center;
 }
 
-.header>.content {
+.header > .content {
   height: 731px;
   background-image: url(../img/header.jpg);
   background-repeat: no-repeat;
@@ -123,7 +146,6 @@ ul {
   font-size: 96px;
   line-height: 78%;
   color: #fff;
-
 }
 
 .header .more {
@@ -143,15 +165,13 @@ main .container {
   align-items: center;
 }
 
-.About>h2 {
+.About > h2 {
   margin-top: 100px;
   margin-bottom: 40px;
   text-align: center;
   font-weight: 700;
   font-size: 40px;
   line-height: 187%;
-
-
 }
 
 .About p {
